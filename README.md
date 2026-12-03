@@ -572,6 +572,7 @@
 | **YNAB** | 预算管理 | [官网](https://www.ynab.com) |
 | **Wave** | 发票/记账 | [官网](https://www.waveapps.com) |
 | **FreshBooks** | 发票/记账 | [官网](https://www.freshbooks.com) |
+| **Receipt Edit** | 发票/收据生成 | [官网](https://receiptedit.com/invoice-generator) |
 
 ### 创作工具
 
