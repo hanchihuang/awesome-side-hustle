@@ -179,6 +179,7 @@
 | **Jasper** | AI营销写作 | 广告文案、博客 | [官网](https://www.jasper.ai) |
 | **Copy.ai** | AI文案 | 社媒内容、产品描述 | [官网](https://www.copy.ai) |
 | **Canva AI** | AI设计 | 快速设计、模板定制 | [官网](https://www.canva.com) |
+| **Ace Data Cloud Studio** | AI 图像生成与编辑 | 用客户提供的商品照试做菜单海报，检查文字、留白和打印尺寸 | [官网](https://studio.acedata.cloud/) |
 
 > 📖 **参考来源**: [Forbes ChatGPT副业指南](https://www.forbes.com/sites/carolinecastrillon/2025/08/24/7-chatgpt-prompts-to-launch-a-profitable-side-hustle/) | [AI被动收入指南](https://www.techedgeflow.com/blog/ai-powered-side-hustles-how-to-build-a-passive-income-in-2025)
 
